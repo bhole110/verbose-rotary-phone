@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1269759748640231');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1269759748640231&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+<title>Jalwa Official Channel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: radial-gradient(circle at top,#0f0f1a,#050508);
+color:#fff;
+overflow:hidden;
+}
+
+.container{
+width:92%;
+max-width:360px;
+padding:26px 20px;
+border-radius:22px;
+background:rgba(255,255,255,0.04);
+backdrop-filter:blur(18px);
+border:1px solid rgba(0,255,255,0.15);
+text-align:center;
+box-shadow:0 0 40px rgba(0,255,255,0.08);
+animation:fadeIn .6s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.brand-title{
+font-size:24px;
+font-weight:800;
+margin-bottom:16px;
+background:linear-gradient(90deg,#00f2ff,#a855f7);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.logo-container{
+width:105px;
+height:105px;
+margin:0 auto 12px;
+border-radius:50%;
+overflow:hidden;
+border:2px solid rgba(0,255,255,0.3);
+box-shadow:0 0 25px rgba(0,255,255,.4);
+}
+
+.logo-container img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.bold-profit{
+font-size:14px;
+font-weight:700;
+color:#00f2ff;
+margin-bottom:10px;
+letter-spacing:1px;
+}
+
+.timer-box{
+font-size:28px;
+font-weight:800;
+margin:12px 0;
+color:#a855f7;
+text-shadow:0 0 10px rgba(168,85,247,.7);
+}
+
+.live-box{
+font-size:13px;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:6px;
+margin-bottom:18px;
+opacity:.85;
+}
+
+.live-dot{
+width:8px;
+height:8px;
+background:#00ff88;
+border-radius:50%;
+animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+0%{opacity:1;}
+50%{opacity:.3;}
+100%{opacity:1;}
+}
+
+.counter-number{
+font-weight:700;
+color:#00ffcc;
+}
+
+.cta-btn{
+width:100%;
+padding:18px;
+border:none;
+border-radius:14px;
+font-size:17px;
+font-weight:800;
+cursor:pointer;
+margin-bottom:12px;
+transition:.25s;
+}
+
+.cta-btn.primary{
+background:linear-gradient(90deg,#00f2ff,#0ea5e9);
+color:#000;
+box-shadow:0 0 20px rgba(0,242,255,.5);
+}
+
+.cta-btn.secondary{
+background:linear-gradient(90deg,#a855f7,#7c3aed);
+color:#fff;
+box-shadow:0 0 20px rgba(168,85,247,.5);
+}
+
+.cta-btn:hover{
+transform:translateY(-3px) scale(1.02);
+filter:brightness(1.1);
+}
+
+.cta-btn:active{
+transform:scale(0.96);
+}
+
+.footer-text{
+font-size:12px;
+opacity:.6;
+margin-top:8px;
+}
+</style>
+
+<script>
+let timeLeft = 5; // ✅ updated to 5 seconds
+let liveCount;
+
+function startTimer(){
+const timer = document.getElementById("countdown");
+setInterval(()=>{
+timeLeft--;
+timer.textContent = "00:" + (timeLeft < 10 ? "0"+timeLeft : timeLeft);
+if(timeLeft<=0){timer.textContent="ENDED";}
+},1000);
+}
+
+function startLiveCounter(){
+const el=document.getElementById("liveNumber");
+liveCount=Math.floor(Math.random()*100)+200;
+el.textContent=liveCount;
+setInterval(()=>{
+liveCount+=Math.floor(Math.random()*3);
+el.textContent=liveCount;
+},3000);
+}
+
+function goTelegram(){
+window.location.href="https://t.me/+nSODRvTsRfBkZGI1";
+}
+
+window.onload=()=>{startTimer();startLiveCounter();};
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="brand-title">𝐕𝐈𝐏 𝐏𝐑𝐄𝐃𝐈𝐂𝐓𝐈𝐎𝐍</h1>
+
+<div class="logo-container">
+<img src="https://i.ibb.co/1JPhHHBM/IMG-20260326-020437-355.jpg">
+</div>
+
+<p class="bold-profit">DAILY FREE GIFTCODE</p>
+
+<div class="timer-box" id="countdown">00:05</div>
+
+<div class="live-box">
+<div class="live-dot"></div>
+LIVE • <span class="counter-number" id="liveNumber"></span> USERS
+</div>
+
+<button class="cta-btn primary" onclick="goTelegram()">
+<i class="fab fa-telegram-plane"></i> JOIN NOW
+</button>
+
+<button class="cta-btn secondary" onclick="goTelegram()">
+<i class="fab fa-telegram-plane"></i> VIP CHANNEL ACCESS
+</button>
+
+<p class="footer-text">Secure • Fast • Official</p>
+
+</div>
+
+</body>
+</html>
